@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "if": ["tremor", "muscle_rigidity", "slow_movement"],
+    "then": "parkinsonian_syndrome"
+  },
+  {
+    "id": 2,
+    "if": ["postural_instability", "parkinsonian_syndrome"],
+    "then": "Parkinsons_disease"
+  },
+  {
+    "id": 3,
+    "if": ["headache", "nausea", "sensitivity_to_light"],
+    "then": "migraine"
+  },
+  {
+    "id": 4,
+    "if": ["migraine", "visual_disturbance"],
+    "then": "migraine_with_aura"
+  },
+  {
+    "id": 5,
+    "if": ["sudden_weakness", "slurred_speech", "facial_droop"],
+    "then": "stroke_suspected"
+  },
+  {
+    "id": 6,
+    "if": ["stroke_suspected", "CT_scan_abnormal"],
+    "then": "ischemic_stroke"
+  },
+  {
+    "id": 7,
+    "if": ["stroke_suspected", "CT_scan_hemorrhage"],
+    "then": "hemorrhagic_stroke"
+  },
+  {
+    "id": 8,
+    "if": ["memory_loss", "disorientation", "confusion"],
+    "then": "cognitive_decline"
+  },
+  {
+    "id": 9,
+    "if": ["cognitive_decline", "MRI_brain_atrophy"],
+    "then": "Alzheimers_disease"
+  },
+  {
+    "id": 10,
+    "if": ["muscle_weakness", "fatigue", "drooping_eyelids"],
+    "then": "myasthenic_syndrome"
+  },
+  {
+    "id": 11,
+    "if": ["myasthenic_syndrome", "positive_acetylcholine_antibodies"],
+    "then": "myasthenia_gravis"
+  },
+  {
+    "id": 12,
+    "if": ["seizure", "loss_of_consciousness"],
+    "then": "epileptic_event"
+  },
+  {
+    "id": 13,
+    "if": ["epileptic_event", "abnormal_EEG"],
+    "then": "epilepsy"
+  },
+  {
+    "id": 14,
+    "if": ["leg_pain", "numbness", "sciatica_sign"],
+    "then": "lumbar_radiculopathy"
+  },
+  {
+    "id": 15,
+    "if": ["lumbar_radiculopathy", "disc_herniation_MRI"],
+    "then": "herniated_disc"
+  },
+  {
+    "id": 16,
+    "if": ["blurred_vision", "eye_pain", "color_vision_loss"],
+    "then": "optic_neuritis"
+  },
+  {
+    "id": 17,
+    "if": ["optic_neuritis", "muscle_spasms", "balance_issues"],
+    "then": "multiple_sclerosis"
+  },
+  {
+    "id": 18,
+    "if": ["unilateral_headache", "tearing_eye", "nasal_congestion"],
+    "then": "cluster_headache"
+  },
+  {
+    "id": 19,
+    "if": ["neck_pain", "fever", "stiff_neck"],
+    "then": "meningitis_suspected"
+  },
+  {
+    "id": 20,
+    "if": ["meningitis_suspected", "positive_CSF_culture"],
+    "then": "bacterial_meningitis"
+  },
+  {
+    "id": 21,
+    "if": ["meningitis_suspected", "CSF_clear", "lymphocytes_present"],
+    "then": "viral_meningitis"
+  },
+  {
+    "id": 22,
+    "if": ["hand_tremor", "irregular_heartbeat", "weight_loss"],
+    "then": "hyperthyroidism_related_tremor"
+  },
+  {
+    "id": 23,
+    "if": ["back_pain", "bladder_incontinence", "leg_numbness"],
+    "then": "cauda_equina_syndrome"
+  },
+  {
+    "id": 24,
+    "if": ["difficulty_swallowing", "muscle_weakness", "tongue_atrophy"],
+    "then": "motor_neuron_disease"
+  },
+  {
+    "id": 25,
+    "if": ["motor_neuron_disease", "EMG_abnormal"],
+    "then": "amyotrophic_lateral_sclerosis"
+  },
+  {
+    "id": 26,
+    "if": ["hand_shaking", "head_tremor", "family_history_tremor"],
+    "then": "essential_tremor"
+  },
+  {
+    "id": 27,
+    "if": ["fatigue", "dizziness", "low_blood_pressure"],
+    "then": "autonomic_dysfunction"
+  },
+  {
+    "id": 28,
+    "if": ["autonomic_dysfunction", "parkinsonian_syndrome"],
+    "then": "multiple_system_atrophy"
+  },
+  {
+    "id": 29,
+    "if": ["sleep_paralysis", "hallucinations", "daytime_sleepiness"],
+    "then": "narcolepsy"
+  },
+  {
+    "id": 30,
+    "if": ["fever", "confusion", "seizure"],
+    "then": "encephalitis_suspected"
+  },
+  {
+    "id": 31,
+    "if": ["encephalitis_suspected", "positive_viral_PCR"],
+    "then": "viral_encephalitis"
+  },
+  {
+    "id": 32,
+    "if": ["memory_loss", "visual_hallucinations", "fluctuating_attention"],
+    "then": "lewy_body_dementia"
+  },
+  {
+    "id": 33,
+    "if": ["hand_numbness", "tingling_fingers", "wrist_pain"],
+    "then": "carpal_tunnel_syndrome"
+  },
+  {
+    "id": 34,
+    "if": ["gait_difficulty", "urinary_incontinence", "dementia"],
+    "then": "normal_pressure_hydrocephalus"
+  },
+  {
+    "id": 35,
+    "if": ["headache", "double_vision", "eye_pain"],
+    "then": "intracranial_pressure_increase"
+  },
+  {
+    "id": 36,
+    "if": ["intracranial_pressure_increase", "papilledema"],
+    "then": "idiopathic_intracranial_hypertension"
+  },
+  {
+    "id": 37,
+    "if": ["facial_pain", "electric_shock_like_pain", "trigger_point"],
+    "then": "trigeminal_neuralgia"
+  },
+  {
+    "id": 38,
+    "if": ["shoulder_weakness", "arm_pain", "numbness_hand"],
+    "then": "brachial_plexus_injury"
+  },
+  {
+    "id": 39,
+    "if": ["uncontrolled_movements", "mood_changes", "genetic_history"],
+    "then": "huntingtons_disease"
+  },
+  {
+    "id": 40,
+    "if": ["visual_loss_one_eye", "jaw_pain", "high_ESR"],
+    "then": "temporal_arteritis"
+  },
+  {
+    "id": 41,
+    "if": ["fever", "neck_stiffness", "positive_kernig_sign"],
+    "then": "meningitis"
+  },
+  {
+    "id": 42,
+    "if": ["muscle_stiffness", "jaw_lock", "wound_history"],
+    "then": "tetanus"
+  },
+  {
+    "id": 43,
+    "if": ["rapid_eye_movement", "emotional_triggers", "cataplexy"],
+    "then": "narcolepsy_type_1"
+  },
+  {
+    "id": 44,
+    "if": ["weakness_lower_limbs", "urinary_retention", "back_pain"],
+    "then": "spinal_cord_compression"
+  },
+  {
+    "id": 45,
+    "if": ["spinal_cord_compression", "tumor_detected_MRI"],
+    "then": "metastatic_spinal_tumor"
+  }
+]
